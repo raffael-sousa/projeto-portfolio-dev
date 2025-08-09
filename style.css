@@ -1,0 +1,102 @@
+:root {
+  color: aliceblue;
+  position: relative;
+}
+
+.marina {
+  box-sizing: border-box;
+  border-radius: 9999px;
+  display: block;
+  margin: auto;
+  position: relative;
+  border: solid #E3646E;
+}
+
+main {
+  background: url(assets/Intro.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: -1;
+}
+
+.initial {
+  margin-top: 60px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.title {
+  width: 700px;
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 56px;
+}
+
+.final {
+  width: 700px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 80px;
+  font-size: 16px;
+}
+
+.git {
+  box-sizing: border-box;
+  background-color: #292C34;
+  border-radius: 9999px;
+  margin-right: 40px;
+  font-size: 24px;
+  padding: 10px;
+}
+
+.html {
+  box-sizing: border-box;
+  background-color: #292C34;
+  border-radius: 9999px;
+  margin-right: 40px;
+  font-size: 24px;
+  padding: 10px;
+}
+
+.css {
+  box-sizing: border-box;
+  background-color: #292C34;
+  border-radius: 9999px;
+  margin-right: 40px;
+  font-size: 24px;
+  padding: 10px;
+}
+
+.javascript {
+  box-sizing: border-box;
+  background-color: #292C34;
+  border-radius: 9999px;
+  margin-right: 40px;
+  font-size: 24px;
+  padding: 10px;
+}
+
+.react {
+  box-sizing: border-box;
+  background-color: #292C34;
+  border-radius: 9999px;
+  margin-right: 40px;
+  font-size: 24px;
+  padding: 10px;
+}
+
+.nodejs {
+  box-sizing: border-box;
+  background-color: #292C34;
+  border-radius: 9999px;
+  margin-right: 40px;
+  font-size: 24px;
+  padding: 10px;
+}
+
+.span {
+  display: flex;
+  justify-content: center;
+}
