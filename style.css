@@ -1,6 +1,8 @@
 :root {
   color: aliceblue;
   position: relative;
+  background-color: #0f1117;
+  font-family: "Asap", sans-serif;
 }
 
 .marina {
@@ -12,17 +14,28 @@
   border: solid #E3646E;
 }
 
+.vetor {
+  position: fixed;
+  left: 51%;
+  top: 19%;
+}
+
+.nome {
+  color: #E3646E;
+}
+
 main {
   background: url(assets/Intro.png);
   background-repeat: no-repeat;
   background-size: cover;
-  background-position: -1;
+  background-position: +1;
 }
 
 .initial {
   margin-top: 60px;
   text-align: center;
   font-size: 20px;
+  font-family: "Inconsolata", monospace;
 }
 
 .title {
@@ -40,6 +53,7 @@ main {
   text-align: center;
   margin-bottom: 80px;
   font-size: 16px;
+  font-family: "Inconsolata", monospace;
 }
 
 .git {
@@ -49,6 +63,7 @@ main {
   margin-right: 40px;
   font-size: 24px;
   padding: 10px;
+  font-family: "Maven Pro", sans-serif;
 }
 
 .html {
@@ -58,6 +73,7 @@ main {
   margin-right: 40px;
   font-size: 24px;
   padding: 10px;
+  font-family: "Maven Pro", sans-serif;
 }
 
 .css {
@@ -67,6 +83,7 @@ main {
   margin-right: 40px;
   font-size: 24px;
   padding: 10px;
+  font-family: "Maven Pro", sans-serif;
 }
 
 .javascript {
@@ -76,6 +93,7 @@ main {
   margin-right: 40px;
   font-size: 24px;
   padding: 10px;
+  font-family: "Maven Pro", sans-serif;
 }
 
 .react {
@@ -85,6 +103,7 @@ main {
   margin-right: 40px;
   font-size: 24px;
   padding: 10px;
+  font-family: "Maven Pro", sans-serif;
 }
 
 .nodejs {
@@ -94,9 +113,30 @@ main {
   margin-right: 40px;
   font-size: 24px;
   padding: 10px;
+  font-family: "Maven Pro", sans-serif;
 }
 
-.span {
+.spaninitial {
   display: flex;
   justify-content: center;
+}
+
+.seta {
+  display: flex;
+  justify-content: center;
+}
+
+.trabalho {
+  color: #E3646E;
+  text-align: center;
+  margin-top: 102px;
+  font-family: "Inconsolata", monospace;
+  font-size: 20px;
+}
+
+.projetos {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 24px;
+  font-weight: bold;
 }
